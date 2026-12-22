@@ -21,7 +21,7 @@ Sou Desenvolvedor Backend Júnior focado em aplicações web e APIs RESTful com 
 
 ###  Projeto em Destaque
 
-* **[expenses-control](https://github.com/kauefr-cmd/expenses-control):** Aplicação para controle de despesas pessoais construída com Laravel e Filament, com gestão de categorias, despesas fixas/variáveis, orçamentos mensais e dashboard interativo, para conseguir percorrer pelo projeto no link disponível entre em contato comigo.
+* **[expenses-control](https://github.com/kauefr-cmd/expenses-control):** Aplicação para controle de despesas pessoais construída com Laravel e Filament, com gestão de categorias, despesas fixas/variáveis, orçamentos mensais e dashboard interativo. Quer testar a aplicação ou ver uma demonstração? Entre em contato comigo pelo LinkedIn!.
 
 ---
 
